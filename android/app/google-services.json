@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "717621145322",
+    "project_id": "bayangida-dac94",
+    "storage_bucket": "bayangida-dac94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717621145322:android:1a53943cc0cb9c47477193",
+        "android_client_info": {
+          "package_name": "com.bayangida.bayangida"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0ECXUKwlBhNRGj0uZ_IKK9t5QQl-d2lo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
